@@ -1,0 +1,31 @@
+{
+  "excel_path": "C:/Users/meir-c/PythonWorkSpace/workLoadDashboard/data/אילי כיתה יא' עודכן 231226 1155.xlsx",
+  "study_sunday_minutes": 60,
+  "study_monday_minutes": 180,
+  "study_tuesday_minutes": 150,
+  "study_wednesday_minutes": 300,
+  "study_thursday_minutes": 0,
+  "study_friday_minutes": 210,
+  "study_saturday_minutes": 480,
+  "default_daily_minutes": 120,
+  "friday_minutes": 360,
+  "saturday_minutes": 360,
+  "rest_after_school_minutes": 30,
+  "break_minutes": 10,
+  "study_block_minutes": 50,
+  "day_end_time": "21:00",
+  "minutes_per_exercise": 20,
+  "single_task_minutes": 120,
+  "exam_prep_minutes": 240,
+  "bagrut_prep_minutes": 300,
+  "exam_min_exercises": 9,
+  "difficulty_multipliers": {
+    "קל": 1.0,
+    "בינוני": 1.25,
+    "קשה": 1.5
+  },
+  "backup_dir": "",
+  "max_backups": 10,
+  "auto_refresh_seconds": 0,
+  "column_map": {}
+}

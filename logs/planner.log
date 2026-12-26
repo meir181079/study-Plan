@@ -1,0 +1,426 @@
+2026-12-18 20:43:00,271 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 20:43:00,286 WARNING app.gui.app_context: מספר משימה 1 (עבודה) מופיע בכמה שורות [2, 13]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:43:00,288 WARNING app.gui.app_context: מספר משימה 2 (עבודה) מופיע בכמה שורות [3, 14]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:43:00,288 WARNING app.gui.app_context: מספר משימה 3 (עבודה) מופיע בכמה שורות [4, 15]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:43:00,289 WARNING app.gui.app_context: מספר משימה 4 (עבודה) מופיע בכמה שורות [5, 16]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:43:00,289 WARNING app.gui.app_context: מספר משימה 6 (עבודה) מופיע בכמה שורות [7, 17]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:44:04,931 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 20:44:04,948 WARNING app.gui.app_context: מספר משימה 1 (עבודה) מופיע בכמה שורות [2, 13]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:44:04,949 WARNING app.gui.app_context: מספר משימה 2 (עבודה) מופיע בכמה שורות [3, 14]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:44:04,949 WARNING app.gui.app_context: מספר משימה 3 (עבודה) מופיע בכמה שורות [4, 15]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:44:04,949 WARNING app.gui.app_context: מספר משימה 4 (עבודה) מופיע בכמה שורות [5, 16]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:44:04,949 WARNING app.gui.app_context: מספר משימה 6 (עבודה) מופיע בכמה שורות [7, 17]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:49:21,527 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 20:49:21,545 WARNING app.gui.app_context: מספר משימה 1 (עבודה) מופיע בכמה שורות [2, 13]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:49:21,547 WARNING app.gui.app_context: מספר משימה 2 (עבודה) מופיע בכמה שורות [3, 14]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:49:21,547 WARNING app.gui.app_context: מספר משימה 3 (עבודה) מופיע בכמה שורות [4, 15]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:49:21,547 WARNING app.gui.app_context: מספר משימה 4 (עבודה) מופיע בכמה שורות [5, 16]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:49:21,547 WARNING app.gui.app_context: מספר משימה 6 (עבודה) מופיע בכמה שורות [7, 17]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:05,437 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 20:50:05,446 WARNING app.gui.app_context: מספר משימה 1 (עבודה) מופיע בכמה שורות [2, 13]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:05,447 WARNING app.gui.app_context: מספר משימה 2 (עבודה) מופיע בכמה שורות [3, 14]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:05,447 WARNING app.gui.app_context: מספר משימה 3 (עבודה) מופיע בכמה שורות [4, 15]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:05,447 WARNING app.gui.app_context: מספר משימה 4 (עבודה) מופיע בכמה שורות [5, 16]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:05,447 WARNING app.gui.app_context: מספר משימה 6 (עבודה) מופיע בכמה שורות [7, 17]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:26,521 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 20:50:26,537 WARNING app.gui.app_context: מספר משימה 1 (עבודה) מופיע בכמה שורות [2, 13]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:26,538 WARNING app.gui.app_context: מספר משימה 2 (עבודה) מופיע בכמה שורות [3, 14]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:26,538 WARNING app.gui.app_context: מספר משימה 3 (עבודה) מופיע בכמה שורות [4, 15]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:26,538 WARNING app.gui.app_context: מספר משימה 4 (עבודה) מופיע בכמה שורות [5, 16]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:50:26,538 WARNING app.gui.app_context: מספר משימה 6 (עבודה) מופיע בכמה שורות [7, 17]; המערכת מזהה משימות לפי מספר שורה
+2026-12-18 20:51:31,349 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 20:57:57,183 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 21:03:02,609 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 21:07:10,214 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 21:11:56,856 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 21:27:27,896 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-18 21:46:56,728 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-19 11:05:53,086 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-19 11:12:11,342 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 10:50:04,157 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:00:29,791 INFO app.services.excel_repository: Loaded 22 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:20:25,119 INFO app.services.excel_repository: Loaded 23 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:21:00,028 INFO app.services.excel_repository: Loaded 23 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:23:59,780 INFO app.services.excel_repository: Loaded 24 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:24:59,778 INFO app.services.excel_repository: Loaded 24 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:26:21,301 INFO app.services.excel_repository: Loaded 24 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:26:23,853 INFO app.services.excel_repository: Loaded 24 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:27:59,788 INFO app.services.excel_repository: Loaded 25 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:30:04,564 INFO app.services.excel_repository: Loaded 26 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:35:04,377 INFO app.services.excel_repository: Loaded 26 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:49:33,575 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 11:49:33,590 WARNING app.gui.app_context: שורה 28: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,590 WARNING app.gui.app_context: שורה 29: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,590 WARNING app.gui.app_context: שורה 30: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,590 WARNING app.gui.app_context: שורה 31: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,590 WARNING app.gui.app_context: שורה 32: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,590 WARNING app.gui.app_context: שורה 33: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 34: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 35: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 36: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 37: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 38: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 39: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 40: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 41: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 42: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,591 WARNING app.gui.app_context: שורה 43: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 44: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 45: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 46: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 47: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 48: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 49: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 50: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 51: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 52: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 53: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,592 WARNING app.gui.app_context: שורה 54: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,593 WARNING app.gui.app_context: שורה 55: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,593 WARNING app.gui.app_context: שורה 56: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,593 WARNING app.gui.app_context: שורה 57: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,593 WARNING app.gui.app_context: שורה 58: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,593 WARNING app.gui.app_context: שורה 59: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,593 WARNING app.gui.app_context: שורה 60: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,595 WARNING app.gui.app_context: שורה 61: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,595 WARNING app.gui.app_context: שורה 62: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,595 WARNING app.gui.app_context: שורה 63: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,595 WARNING app.gui.app_context: שורה 64: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,595 WARNING app.gui.app_context: שורה 65: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,595 WARNING app.gui.app_context: שורה 66: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 67: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 68: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 69: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 70: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 71: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 72: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 73: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 74: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 75: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 11:49:33,596 WARNING app.gui.app_context: שורה 76: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,613 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 21:09:12,629 WARNING app.gui.app_context: שורה 28: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,629 WARNING app.gui.app_context: שורה 29: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,629 WARNING app.gui.app_context: שורה 30: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,629 WARNING app.gui.app_context: שורה 31: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,630 WARNING app.gui.app_context: שורה 32: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,630 WARNING app.gui.app_context: שורה 33: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,630 WARNING app.gui.app_context: שורה 34: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,630 WARNING app.gui.app_context: שורה 35: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,630 WARNING app.gui.app_context: שורה 36: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,630 WARNING app.gui.app_context: שורה 37: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,630 WARNING app.gui.app_context: שורה 38: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,630 WARNING app.gui.app_context: שורה 39: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 40: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 41: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 42: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 43: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 44: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 45: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 46: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 47: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,631 WARNING app.gui.app_context: שורה 48: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 49: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 50: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 51: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 52: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 53: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 54: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 55: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 56: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,632 WARNING app.gui.app_context: שורה 57: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,633 WARNING app.gui.app_context: שורה 58: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,633 WARNING app.gui.app_context: שורה 59: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,633 WARNING app.gui.app_context: שורה 60: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,635 WARNING app.gui.app_context: שורה 61: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,635 WARNING app.gui.app_context: שורה 62: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,635 WARNING app.gui.app_context: שורה 63: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,635 WARNING app.gui.app_context: שורה 64: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,635 WARNING app.gui.app_context: שורה 65: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,635 WARNING app.gui.app_context: שורה 66: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,635 WARNING app.gui.app_context: שורה 67: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 68: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 69: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 70: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 71: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 72: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 73: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 74: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 75: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:09:12,636 WARNING app.gui.app_context: שורה 76: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,533 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-23 21:12:21,549 WARNING app.gui.app_context: שורה 28: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,549 WARNING app.gui.app_context: שורה 29: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,549 WARNING app.gui.app_context: שורה 30: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,549 WARNING app.gui.app_context: שורה 31: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,549 WARNING app.gui.app_context: שורה 32: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,549 WARNING app.gui.app_context: שורה 33: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,549 WARNING app.gui.app_context: שורה 34: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,549 WARNING app.gui.app_context: שורה 35: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 36: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 37: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 38: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 39: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 40: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 41: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 42: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 43: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,550 WARNING app.gui.app_context: שורה 44: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,551 WARNING app.gui.app_context: שורה 45: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,551 WARNING app.gui.app_context: שורה 46: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,551 WARNING app.gui.app_context: שורה 47: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,551 WARNING app.gui.app_context: שורה 48: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,551 WARNING app.gui.app_context: שורה 49: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,551 WARNING app.gui.app_context: שורה 50: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,551 WARNING app.gui.app_context: שורה 51: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,551 WARNING app.gui.app_context: שורה 52: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 53: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 54: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 55: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 56: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 57: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 58: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 59: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 60: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,552 WARNING app.gui.app_context: שורה 61: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 62: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 63: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 64: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 65: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 66: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 67: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 68: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 69: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 70: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,553 WARNING app.gui.app_context: שורה 71: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,554 WARNING app.gui.app_context: שורה 72: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,554 WARNING app.gui.app_context: שורה 73: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,554 WARNING app.gui.app_context: שורה 74: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,554 WARNING app.gui.app_context: שורה 75: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-23 21:12:21,554 WARNING app.gui.app_context: שורה 76: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,322 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-24 09:07:02,343 WARNING app.gui.app_context: שורה 28: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,344 WARNING app.gui.app_context: שורה 29: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,344 WARNING app.gui.app_context: שורה 30: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,344 WARNING app.gui.app_context: שורה 31: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,344 WARNING app.gui.app_context: שורה 32: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 33: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 34: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 35: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 36: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 37: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 38: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 39: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 40: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,345 WARNING app.gui.app_context: שורה 41: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 42: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 43: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 44: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 45: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 46: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 47: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 48: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 49: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 50: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 51: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 52: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 53: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 54: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,346 WARNING app.gui.app_context: שורה 55: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,347 WARNING app.gui.app_context: שורה 56: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,347 WARNING app.gui.app_context: שורה 57: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,347 WARNING app.gui.app_context: שורה 58: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,347 WARNING app.gui.app_context: שורה 59: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,347 WARNING app.gui.app_context: שורה 60: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,349 WARNING app.gui.app_context: שורה 61: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,349 WARNING app.gui.app_context: שורה 62: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,349 WARNING app.gui.app_context: שורה 63: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,349 WARNING app.gui.app_context: שורה 64: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,349 WARNING app.gui.app_context: שורה 65: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,350 WARNING app.gui.app_context: שורה 66: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,350 WARNING app.gui.app_context: שורה 67: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,350 WARNING app.gui.app_context: שורה 68: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,350 WARNING app.gui.app_context: שורה 69: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,350 WARNING app.gui.app_context: שורה 70: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,350 WARNING app.gui.app_context: שורה 71: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,351 WARNING app.gui.app_context: שורה 72: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,351 WARNING app.gui.app_context: שורה 73: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,351 WARNING app.gui.app_context: שורה 74: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,351 WARNING app.gui.app_context: שורה 75: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 09:07:02,351 WARNING app.gui.app_context: שורה 76: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,583 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' 26-27.xlsx
+2026-12-24 17:34:46,625 WARNING app.gui.app_context: שורה 28: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,626 WARNING app.gui.app_context: שורה 29: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,626 WARNING app.gui.app_context: שורה 30: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,626 WARNING app.gui.app_context: שורה 31: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,626 WARNING app.gui.app_context: שורה 32: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,627 WARNING app.gui.app_context: שורה 33: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,627 WARNING app.gui.app_context: שורה 34: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,627 WARNING app.gui.app_context: שורה 35: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,627 WARNING app.gui.app_context: שורה 36: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,628 WARNING app.gui.app_context: שורה 37: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,628 WARNING app.gui.app_context: שורה 38: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,628 WARNING app.gui.app_context: שורה 39: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,628 WARNING app.gui.app_context: שורה 40: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,628 WARNING app.gui.app_context: שורה 41: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,628 WARNING app.gui.app_context: שורה 42: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,628 WARNING app.gui.app_context: שורה 43: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,628 WARNING app.gui.app_context: שורה 44: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,630 WARNING app.gui.app_context: שורה 45: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,630 WARNING app.gui.app_context: שורה 46: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,630 WARNING app.gui.app_context: שורה 47: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,630 WARNING app.gui.app_context: שורה 48: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,630 WARNING app.gui.app_context: שורה 49: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,631 WARNING app.gui.app_context: שורה 50: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,631 WARNING app.gui.app_context: שורה 51: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,631 WARNING app.gui.app_context: שורה 52: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,632 WARNING app.gui.app_context: שורה 53: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,632 WARNING app.gui.app_context: שורה 54: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,633 WARNING app.gui.app_context: שורה 55: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,633 WARNING app.gui.app_context: שורה 56: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,633 WARNING app.gui.app_context: שורה 57: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,633 WARNING app.gui.app_context: שורה 58: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,634 WARNING app.gui.app_context: שורה 59: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,634 WARNING app.gui.app_context: שורה 60: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,634 WARNING app.gui.app_context: שורה 61: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,634 WARNING app.gui.app_context: שורה 62: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,634 WARNING app.gui.app_context: שורה 63: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,634 WARNING app.gui.app_context: שורה 64: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,634 WARNING app.gui.app_context: שורה 65: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,635 WARNING app.gui.app_context: שורה 66: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,635 WARNING app.gui.app_context: שורה 67: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,635 WARNING app.gui.app_context: שורה 68: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,635 WARNING app.gui.app_context: שורה 69: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,635 WARNING app.gui.app_context: שורה 70: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,637 WARNING app.gui.app_context: שורה 71: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,637 WARNING app.gui.app_context: שורה 72: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,637 WARNING app.gui.app_context: שורה 73: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,637 WARNING app.gui.app_context: שורה 74: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,637 WARNING app.gui.app_context: שורה 75: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:46,637 WARNING app.gui.app_context: שורה 76: סה"כ תרגילים אינו תקין – נספר כ-0
+2026-12-24 17:34:58,960 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:34:58,996 WARNING app.gui.app_context: שורה 83: חסרים מקצוע ומשימה – השורה דולגה
+2026-12-24 17:34:58,997 WARNING app.gui.app_context: שורה 84: חסרים מקצוע ומשימה – השורה דולגה
+2026-12-24 17:34:58,997 WARNING app.gui.app_context: מספר משימה 72 (אירוע) מופיע בכמה שורות [73, 74, 75, 76]; המערכת מזהה משימות לפי מספר שורה
+2026-12-24 17:35:07,620 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:35:07,644 WARNING app.gui.app_context: שורה 83: חסרים מקצוע ומשימה – השורה דולגה
+2026-12-24 17:35:07,646 WARNING app.gui.app_context: שורה 84: חסרים מקצוע ומשימה – השורה דולגה
+2026-12-24 17:35:07,646 WARNING app.gui.app_context: מספר משימה 72 (אירוע) מופיע בכמה שורות [73, 74, 75, 76]; המערכת מזהה משימות לפי מספר שורה
+2026-12-24 17:39:36,685 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:42:36,413 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:43:36,392 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:44:10,396 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:44:24,744 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:44:29,562 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:44:29,791 INFO app.services.excel_repository: Updated 2 cells in C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:44:29,837 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:44:49,856 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:52:19,637 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 17:54:26,589 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 18:07:02,681 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 18:10:12,462 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 18:11:00,482 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 18:12:34,212 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 18:15:33,221 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 18:17:36,015 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 18:18:29,679 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-24 18:19:20,359 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 12:53:08,021 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:09:06,109 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:14:49,707 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:30:55,438 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:32:35,835 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:39:28,991 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:41:51,655 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:43:21,345 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:44:30,496 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:45:44,572 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:47:39,258 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:48:43,357 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:52:03,464 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:52:28,168 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:54:09,495 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:56:11,476 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 13:57:33,277 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 14:00:42,753 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 14:04:03,636 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 14:06:41,045 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 14:07:02,130 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 14:09:36,592 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 14:11:07,811 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 14:12:04,869 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 14:18:32,090 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 19:59:55,127 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:02:53,853 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:06:57,774 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:12:00,032 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:14:26,065 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:32:21,164 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:44:29,840 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:47:34,294 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:48:47,874 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:54:32,130 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:56:32,073 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 20:57:29,566 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:00:36,616 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:02:36,508 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:05:52,048 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:06:55,245 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:08:16,285 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:08:39,004 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:09:37,994 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:11:41,457 INFO app.services.excel_repository: Loaded 74 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:13:31,636 INFO app.services.excel_repository: Loaded 74 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:17:45,195 INFO app.services.excel_repository: Loaded 74 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:20:57,425 INFO app.services.excel_repository: Loaded 74 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:23:52,684 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:24:44,877 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:25:41,849 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:37:27,085 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:40:15,763 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-25 21:48:14,141 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 09:25:08,878 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 09:28:11,022 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 09:32:26,941 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 09:34:12,078 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 09:44:19,576 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 09:46:14,532 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 09:52:23,801 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 09:54:08,722 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 12:49:31,678 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:07:25,474 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:13:59,820 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:14:33,716 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:14:58,308 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:17:45,186 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:26:02,331 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:27:27,549 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:36:00,783 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 15:36:54,211 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:01:16,476 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:04:53,906 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:05:57,466 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:06:48,365 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:08:12,114 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:09:27,175 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:11:55,035 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:13:00,514 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:16:01,601 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:20:53,047 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:22:32,261 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:27:34,822 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:29:06,796 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:32:02,943 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:41:11,920 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:42:53,178 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:48:41,099 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:51:03,765 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:52:04,307 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:55:08,022 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 16:59:20,488 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 17:20:20,328 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 18:51:15,949 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 18:51:26,990 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 20:28:46,766 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 20:32:12,571 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
+2026-12-26 20:40:42,330 INFO app.services.excel_repository: Loaded 75 tasks from C:\Users\meir-c\PythonWorkSpace\workLoadDashboard\data\אילי כיתה יא' עודכן 231226 1155.xlsx
